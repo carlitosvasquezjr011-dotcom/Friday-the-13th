@@ -1,0 +1,36 @@
+@charset "UTF-8";
+/* CSS Document */
+body {background-image: url("images/bk.webp")}
+
+.title {display: flex; justify-content: center; width: 810; height: 815px;}
+
+.headline {text-align: center; text-decoration-style: solid; text-transform: capitalize; font-size: 50px; padding: 0px; margin-bottom: 0px; color: #E72427; text-decoration: underline; justify-content: center; display: flex; align-content: center;}
+
+.left {float: left; height: 900px; width: 655px; }
+
+.synop {text-align: center; color: #F1F1F1; font-size: 25px; padding: 10px; margin: 10px; }
+
+.text {color: #f1f1f1; text-align: center; font-size: 25px}
+
+/* Style the topnav */
+
+.topnav {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;width: 1440px;
+}
+
+/* Style links in topnav */
+.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 18px 20px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav li a:hover {
+  background-color: #dddddd;
+  color: black }
